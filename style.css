@@ -1,0 +1,18 @@
+body{
+    background-color: #d8bfd8;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif
+}
+header{
+    background-color: black;
+   
+}
+button{
+    background-color:#ffaddf;
+     font-size:medium ;
+    }
+
+h1{
+    background-color: #ddb8e3;
+    font-size: larger;
+}
